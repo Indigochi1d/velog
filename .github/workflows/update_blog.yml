@@ -7,7 +7,8 @@ on:
         - main # 또는 워크플로우를 트리거하고 싶은 브랜치 이름
   workflow_dispatch:	# 수동 실행 트리거 추가
   schedule:
-    - cron: '0 10 * * *' 
+    - cron: '7 6 * * *'   # 한국 시간 15:07
+    - cron: '7 10 * * *'  # 한국 시간 19:07
 
 jobs:
   update_blog:
